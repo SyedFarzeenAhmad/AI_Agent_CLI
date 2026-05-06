@@ -1,0 +1,36 @@
+{
+  "name": "scaler-clone-agent",
+  "version": "1.0.0",
+  "description": "A conversational CLI agent that uses Google Gemini to clone websites in the spirit of Scaler Academy.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "scaler-agent": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test tests/safety.test.js tests/agent.test.js tests/prompt.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "cli",
+    "agent",
+    "gemini",
+    "ai",
+    "scaler",
+    "code-generation"
+  ],
+  "author": "Syed Farzeen Ahmad",
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^0.7.0",
+    "axios": "^1.7.7",
+    "chalk": "^5.3.0",
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "open": "^11.0.0",
+    "ora": "^8.1.0"
+  }
+}

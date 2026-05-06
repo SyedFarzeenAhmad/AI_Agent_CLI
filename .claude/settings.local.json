@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm test *)",
+      "Bash(node -e \"import\\('./src/agent.js'\\).then\\(m => console.log\\('agent.js loads ok:', Object.keys\\(m\\)\\)\\).catch\\(e => { console.error\\('fail:', e.message\\); process.exit\\(1\\); }\\)\")"
+    ]
+  }
+}

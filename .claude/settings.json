@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"import\\('./src/index.js'\\)\")",
+      "Bash(node -e ' *)"
+    ]
+  }
+}
